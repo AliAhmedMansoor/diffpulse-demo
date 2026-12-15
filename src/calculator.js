@@ -17,4 +17,8 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, subtract, multiply, divide };
+function percent(value, rate) {
+  return (value * rate) / 100;
+}
+
+module.exports = { add, subtract, multiply, divide, percent };
