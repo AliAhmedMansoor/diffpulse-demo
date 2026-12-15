@@ -1,0 +1,10 @@
+{
+  "name": "diffpulse-demo",
+  "version": "1.0.0",
+  "description": "A tiny calculator used as a demo target for DiffPulse",
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
